@@ -70,7 +70,7 @@
         var v = form.elements[n].value.trim();
         if (v) lines.push(labels[n] + ": " + v);
       });
-      var url = "https://wa.me/919714196960?text=" + encodeURIComponent(lines.join("\n"));
+      var url = "https://wa.me/916354751152?text=" + encodeURIComponent(lines.join("\n"));
       track("generate_lead", { grade: form.elements.grade.value, quantity: form.elements.quantity.value });
       status.className = "form-status ok";
       status.textContent = "Your enquiry is ready in WhatsApp. Press Send there to reach us. ";
